@@ -30,6 +30,8 @@ import cv2
 import matplotlib.pyplot as plt
 ```
 
+
+
 #### Cell 2 — Load and Display the Grayscale Image
 
 ```python
@@ -44,6 +46,8 @@ plt.title('Original Grayscale Image')
 plt.axis('off')
 plt.show()
 ```
+
+<img width="768" height="515" alt="image" src="https://github.com/user-attachments/assets/eda8a071-e870-4dab-8aaa-635be58b7390" />
 
 #### Cell 3 — Extract Region of Interest (ROI)
 
@@ -62,6 +66,9 @@ plt.axis('off')
 plt.show()
 ```
 
+<img width="528" height="395" alt="image" src="https://github.com/user-attachments/assets/b17f63c5-a35a-49fb-ace9-69365bdf3ce6" />
+
+
 Adjust the coordinates to select a different region of the image.
 
 ### II. Load Haar Cascade Classifiers
@@ -79,6 +86,9 @@ eye_cascade = cv2.CascadeClassifier(
 if face_cascade.empty() or eye_cascade.empty():
     raise RuntimeError('Unable to load Haar cascade classifiers.')
 ```
+
+<img width="730" height="507" alt="image" src="https://github.com/user-attachments/assets/12c2064c-61db-48ae-bec3-e87cf5996420" />
+
 
 ### III. Perform Face Detection in Images
 
@@ -108,6 +118,9 @@ def detect_face(image, label=False):
 
     return face_img
 ```
+
+<img width="713" height="500" alt="image" src="https://github.com/user-attachments/assets/4780e9da-6025-4cef-bff9-711721c208c7" />
+
 
 ### IV. Perform Eye Detection in Images
 
@@ -213,16 +226,10 @@ finally:
     cv2.destroyAllWindows()
 ```
 
-Run Cell 10 in a local desktop Python environment with webcam access. Click the OpenCV window and press ESC to stop. Hosted notebook environments may not support webcam access or OpenCV GUI windows.
 
-## Expected Output
+<img width="1033" height="266" alt="image" src="https://github.com/user-attachments/assets/0815bb03-7126-47b4-9df0-5d1f1e8cea85" />
 
-1. Original grayscale image.
-2. Extracted region of interest.
-3. White rectangles around detected faces.
-4. White rectangles around detected eyes.
-5. Side-by-side comparison of detection results.
-6. Live webcam video with face rectangles and labels.
+
 
 ## Result
 
